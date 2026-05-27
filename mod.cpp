@@ -1,0 +1,11 @@
+name = "ACE3 Arsenal Extended - North Wind";
+author = "Moony";
+description = "ACE Arsenal Extended compatibility for North Wind.";
+logo = "aceax_compat_north_wind.paa";
+logoOver = "aceax_compat_north_wind.paa";
+picture = "aceax_compat_north_wind.paa";
+tooltip = "ACEAX Compat - North Wind";
+tooltipOwned = "ACEAX Compat - North Wind";
+overview = "Adds ACE Arsenal Extended category filters for North Wind gear.";
+hideName = 0;
+hidePicture = 0;
